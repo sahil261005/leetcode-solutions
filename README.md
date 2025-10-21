@@ -1,5 +1,10 @@
 # 🚀 LeetCode Solutions
 
+[![GitHub stars](https://img.shields.io/github/stars/sahil261005/leetcode-solutions?style=social)](https://github.com/sahil261005/leetcode-solutions/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/sahil261005/leetcode-solutions?style=social)](https://github.com/sahil261005/leetcode-solutions/network/members)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![First Timers](https://img.shields.io/badge/first--timers--only-friendly-blue.svg)](QUICKSTART.md)
+
 A collection of solutions to LeetCode problems in various programming languages.
 
 ## 📋 Table of Contents
@@ -112,8 +117,11 @@ The solutions cover a wide range of topics including:
 
 Contributions are welcome! Here are some ways you can contribute:
 
+### 🌟 New to Open Source?
+**[→ Start Here: QUICKSTART.md](QUICKSTART.md)** - Complete beginner's guide to making your first PR (15-30 minutes)
+
 ### First-Time Contributors
-If you're looking to make your first contribution, check out our **[GOOD_FIRST_ISSUES.md](GOOD_FIRST_ISSUES.md)** for a comprehensive list of beginner-friendly tasks!
+Looking for your first issue? Check out **[GOOD_FIRST_ISSUES.md](GOOD_FIRST_ISSUES.md)** for 13+ beginner-friendly tasks!
 
 Quick starter ideas:
 
