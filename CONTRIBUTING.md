@@ -196,7 +196,9 @@ Then:
 
 ## 💡 Need Help?
 
-- Check existing solutions for examples
+- Check the `examples/` directory for well-documented solution examples
+- Use templates from `.github/templates/` as starting points
+- Check existing solutions for reference
 - Look at closed PRs for inspiration
 - Open an issue if you're stuck
 - Ask questions in your PR

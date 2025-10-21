@@ -113,7 +113,9 @@ The solutions cover a wide range of topics including:
 Contributions are welcome! Here are some ways you can contribute:
 
 ### First-Time Contributors
-If you're looking to make your first contribution, here are some good starter issues:
+If you're looking to make your first contribution, check out our **[GOOD_FIRST_ISSUES.md](GOOD_FIRST_ISSUES.md)** for a comprehensive list of beginner-friendly tasks!
+
+Quick starter ideas:
 
 1. **Add Missing Problem Descriptions**
    - Add comments at the top of solution files describing the problem
@@ -155,7 +157,14 @@ If you're looking to make your first contribution, here are some good starter is
 
 ## 📂 Structure
 
-Currently, all solutions are in the root directory. Future improvements may include:
+Currently, all solutions are in the root directory. The repository includes:
+
+### Directories
+- **`.github/templates/`** - Solution templates for Python, JavaScript, and SQL
+- **`examples/`** - Well-documented example solutions demonstrating best practices
+
+### Future Improvements
+Future improvements may include:
 - Organizing by difficulty level (Easy/Medium/Hard)
 - Categorizing by topic (Arrays, Trees, Dynamic Programming, etc.)
 - Separating by language (Python/, JavaScript/, SQL/)
